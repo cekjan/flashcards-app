@@ -44,6 +44,16 @@
       "organization": "Univerzitet Primer",
       "adminRegCode": "REG-ADM10",
       "adminKey": "REG-ADM10"
+    },
+    {
+      "id": "eabc",
+      "fullName": "Pavle M",
+      "username": "pavlem123",
+      "email": "pavle.mancic@gmail.com",
+      "password": "Pavle12345",
+      "role": "student",
+      "institution": "Metropolitan",
+      "studyField": "SI / III"
     }
   ],
   "decks": [
@@ -355,6 +365,17 @@
       "percentage": 80,
       "timestamp": "2026-06-28T16:34:43.580Z",
       "rating": "easy"
+    },
+    {
+      "id": "6e25",
+      "userId": "f6e4",
+      "deckId": "1",
+      "deckName": "Programiranje",
+      "correct": 5,
+      "total": 7,
+      "percentage": 71,
+      "timestamp": "2026-08-28T20:14:03.874Z",
+      "rating": null
     }
   ]
 }
