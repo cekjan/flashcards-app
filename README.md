@@ -1,16 +1,11 @@
-# React + Vite
+## Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a full-stack flashcards learning web application built with React, Vite, Tailwind CSS, and an Express REST backend. It enables students and instructors to register and sign in with role-based access, manage flashcard decks and cards, run interactive study sessions with score tracking, and verify core flows through automated unit, integration, and end-to-end tests.
 
-Currently, two official plugins are available:
+## Key Features & Architecture
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend SPA & Routing:** Built with React, React Router (`src/App.jsx`), and Tailwind CSS, separating public views (`Home`, `Login`, `Register`) from role-protected pages (`DataList`, `DataDetail`, `MyDecks`, `Profile`, `Admin`) via `ProtectedRoute`.
+- **Authentication & Role Management (`AuthContext`):** Supports student and administrator/instructor login and registration backed by `localStorage` session persistence, `yup` form validation, and admin access key verification.
+- **Interactive Study Sessions (`DataDetail` & `MyDecks`):** Allows users to browse and search decks, create personal decks and cards, flip flashcards, track correct answers, save study sessions, and rate deck difficulty.
+- **Express JSON Backend (`backend/server.js`):** Provides RESTful CRUD and query-filtered endpoints (`users`, `decks`, `cards`, `sessions`) backed by `db.json` (and an isolated `db.test.json` when running under `NODE_ENV=test`).
+- **Automated Testing:** Includes frontend component tests (`Login.test.jsx`, `Register.test.jsx`), backend unit and Supertest integration tests (`utils.test.js`, `integration.test.js`) with Vitest, and Playwright E2E tests (`e2e/auth-and-learn.spec.js`).
